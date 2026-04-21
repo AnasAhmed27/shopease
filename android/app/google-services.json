@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "828994933033",
+    "project_id": "shopease-494c1",
+    "storage_bucket": "shopease-494c1.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828994933033:android:b84898f36620deb3ed2738",
+        "android_client_info": {
+          "package_name": "com.example.my_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUA8ON3oouixWWRVzrKGwl-E8P6RcilTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828994933033:android:838c8d0f48fd3fd9ed2738",
+        "android_client_info": {
+          "package_name": "com.example.my_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUA8ON3oouixWWRVzrKGwl-E8P6RcilTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828994933033:android:d0ada2d9444c87d1ed2738",
+        "android_client_info": {
+          "package_name": "com.example.shopease"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUA8ON3oouixWWRVzrKGwl-E8P6RcilTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
